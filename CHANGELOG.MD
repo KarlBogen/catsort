@@ -1,5 +1,6 @@
 UNRELEASED
 
+- PostLink() - Sicherheitsabfrage hinzugefügt
 - Button "Bearbeiten" im Systemmodul hinzugefügt
 - Cursor-Darstellung verändert
 
